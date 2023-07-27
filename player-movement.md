@@ -1,4 +1,4 @@
-#### Read keyboard input to move a player object  
+#### Move a player object using the keyboard
  
 ```lua
  init = function()
